@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style/health_analysis.css" />
+    <title>Contact Us</title>
+  </head>
+  <body>
+    <nav>
+      <h1>Health Analysis Census</h1>
+      <ul>
+        <li><a href="./index.html" id="home">Home </a></li>
+        <li><a href="./health_contact.html" id="contact">Contact Us </a></li>
+      </ul>
+    </nav>
+    <section>
+      <div class="container">
+        <h1>Contact Us</h1>
+        <h2>
+          Feel free to contact us to know more about your conditions and for
+          treatment methods.
+        </h2>
+        <form id="contactForm">
+          <div>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div>
+            <label for="condition">Condition</label>
+            <input type="text" id="condition" name="condition" required />
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button
+            type="submit"
+            onclick="thankyou()"
+            class="btn contact-form-btn"
+          >
+            Submit
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <script>
+      function thankyou() {
+        alert("Thank you for contacting us!");
+      }
+    </script>
+  </body>
+</html>
