@@ -1,0 +1,188 @@
+/* Basic CSS for the navigation bar */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+nav {
+  background-color: #f0f0f0;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav ul {
+  list-style-type: none;
+  /* padding: 0; */
+}
+
+nav ul li {
+  display: inline;
+  margin-right: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Basic CSS for the form elements */
+body {
+  font-family: Arial, sans-serif;
+  /* margin: 20px; */
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+div {
+  margin-bottom: 10px;
+}
+
+fieldset {
+  border-color: transparent;
+}
+
+label {
+  display: inline-block;
+  width: 100px;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+  width: 200px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
+
+/* Basic CSS for the report section */
+h2 {
+  margin-top: 30px;
+}
+
+#report,
+#result {
+  padding: 10px;
+  max-width: 400px;
+  word-wrap: break-word;
+}
+#result {
+  height: 400px;
+  width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+}
+#result img {
+  width: 200px;
+  height: 100px;
+}
+
+.container {
+  max-width: 940px;
+  margin: 0 auto;
+}
+
+.input-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.input-container span {
+  display: inline-block;
+  width: 100px;
+}
+
+.input-container label {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  width: auto;
+  cursor: pointer;
+}
+
+.input-container input[type="radio"] {
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.btn {
+  display: inline-block;
+  vertical-align: baseline;
+  font-size: 14px;
+  font-weight: normal;
+  line-height: 20px;
+  text-decoration: none;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  background-color: rgb(211, 211, 211);
+  color: black;
+  padding: 6px 12px;
+  margin: 0 20px;
+  cursor: pointer;
+}
+
+.form-btn {
+  background-color: #4caf50;
+  color: white;
+  margin: 0;
+}
+.form-btn:hover {
+  background-color: #45a049;
+}
+
+.search-btn {
+  background-color: #4caf50;
+  color: white;
+  margin: 0;
+  padding: 1px 10px;
+}
+
+.search-btn:hover {
+  background-color: #45a049;
+}
+
+// Health Analysis styles
+#contactForm {
+  max-width: 400px;
+  margin: 0 auto;
+}
+#contactForm input,
+#contactForm textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 8px;
+}
+
+.contact-form-btn {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin: 0;
+}
+
+.contact-form-btn:hover {
+  background-color: #0056b3;
+}
+
+/* #contactForm button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+#contactForm button:hover {
+  background-color: #0056b3;
+} */
